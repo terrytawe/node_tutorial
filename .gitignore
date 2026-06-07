@@ -1,0 +1,15 @@
+# Ignore macOS Finder files
+.DS_Store
+
+# Ignore environment variables and secrets
+.env
+.env.local
+
+# Ignore dependency directories
+node_modules/
+vendor/
+
+# Ignore build outputs and logs
+dist/
+build/
+*.log
